@@ -216,5 +216,13 @@ __marimo__/
 .streamlit/secrets.toml
 
 
-.DS_Stamp
+.DS_Store
 .idea/
+
+# docs folder for original documents
+docs/
+
+# Ignore Chroma database folder
+chroma_db/
+
+
